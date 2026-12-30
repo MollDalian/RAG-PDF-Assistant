@@ -1,0 +1,39 @@
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = [
+    "E", "F", "I", "UP", "B", "SIM", "C4", "RUF",
+    "S",   # bandit: security
+    "PL",  # pylint
+    "PT",  # pytest style
+    "PIE", "RET", "PERF", "ERA", # simplifications, leftover commented-out code
+    "N",   # PEP 8 naming
+    "A",   # no shadowing of builtins
+    "T20", # no stray print()
+    "PTH", # pathlib instead of os.path
+    "ARG", # unused arguments
+    "ANN", # type annotations
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = [
+    "S101",    # assert is how pytest tests work
+    "PLR2004", # literal values are clearer in tests
+    "ANN401",  # the fakes accept any argument
+    "ARG",     # the fakes accept arguments they do not use
+]
+
+[tool.mypy]
+strict = true
+files = ["qabot.py", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "--cov=qabot --cov-branch --cov-report=term-missing"
+
+[tool.coverage.report]
+fail_under = 100
+exclude_also = ['if __name__ == "__main__":']

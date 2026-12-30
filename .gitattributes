@@ -1,0 +1,4 @@
+# Everything in the repository is LF.
+* text=auto eol=lf
+*.pdf binary
+*.png binary
