@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "qabot",
+      "runtimeExecutable": ".venv/Scripts/python.exe",
+      "runtimeArgs": ["qabot.py"],
+      "port": 7860
+    }
+  ]
+}
