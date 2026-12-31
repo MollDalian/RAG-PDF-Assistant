@@ -1,6 +1,6 @@
-# QA Bot: Ask Your PDF
+# RAG PDF Assistant
 
-[![CI](https://github.com/MollDalian/AI-Rag-LangChain/actions/workflows/ci.yml/badge.svg)](https://github.com/MollDalian/AI-Rag-LangChain/actions/workflows/ci.yml)
+[![CI](https://github.com/MollDalian/RAG-PDF-Assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/MollDalian/RAG-PDF-Assistant/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -50,8 +50,8 @@ flowchart LR
 You need Python 3.11 or later.
 
 ```sh
-git clone https://github.com/MollDalian/AI-Rag-LangChain.git
-cd AI-Rag-LangChain
+git clone https://github.com/MollDalian/RAG-PDF-Assistant.git
+cd RAG-PDF-Assistant
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
