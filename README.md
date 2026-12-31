@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/MollDalian/RAG-PDF-Assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/MollDalian/RAG-PDF-Assistant/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
+[![Typed: mypy strict](https://img.shields.io/badge/typed-mypy%20strict-blue.svg)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A Retrieval-Augmented Generation (RAG) assistant that answers questions about a PDF and
